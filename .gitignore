@@ -1,0 +1,8 @@
+.env
+credentials.json
+.venv/
+__pycache__/
+*.pyc
+logs/*.log
+chart_preview.png
+sheet_dump.csv
